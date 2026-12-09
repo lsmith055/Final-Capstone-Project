@@ -1,0 +1,115 @@
+<div id="mh-info" style="font-family:Arial,Helvetica,sans-serif;max-width:860px;margin:0 auto;color:#1b2a41;line-height:1.45">
+<style>
+#mh-info *{box-sizing:border-box}
+#mh-info .hd{background:#0033a0;color:#fff;padding:24px;border-radius:12px 12px 0 0}
+#mh-info .hd h2{margin:0 0 6px;font-size:26px;color:#fff}
+#mh-info .hd p{margin:0;opacity:.9;font-size:15px}
+#mh-info .tabs{display:flex;flex-wrap:wrap;background:#e8edf7}
+#mh-info .tabs button{flex:1;min-width:140px;padding:12px;border:0;background:none;font-weight:bold;font-size:14px;cursor:pointer;color:#0033a0;border-bottom:4px solid transparent}
+#mh-info .tabs button.on{background:#fff;border-bottom-color:#e8a317}
+#mh-info .pane{display:none;padding:22px;background:#fff;border:1px solid #d5dcea;border-top:0}
+#mh-info .pane.on{display:block}
+#mh-info .big{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+#mh-info .stat{flex:1;min-width:180px;background:#f3f6fc;border-left:5px solid #0033a0;padding:12px;border-radius:6px}
+#mh-info .stat b{display:block;font-size:30px;color:#0033a0}
+#mh-info .row{display:flex;align-items:center;margin:8px 0;font-size:14px}
+#mh-info .lab{width:150px;flex:none}
+#mh-info .track{flex:1;background:#eef1f6;border-radius:4px;height:28px;position:relative}
+#mh-info .bar{height:100%;border-radius:4px;background:#0033a0;width:0;transition:width .7s;color:#fff;font-weight:bold;padding:4px 8px;white-space:nowrap}
+#mh-info .bar.o{background:#e8a317;color:#1b2a41}
+#mh-info .bar.r{background:#c0392b}
+#mh-info .cols{display:flex;align-items:flex-end;gap:14px;height:220px;border-bottom:2px solid #1b2a41;margin:10px 0 4px}
+#mh-info .col{flex:1;background:#0033a0;border-radius:4px 4px 0 0;position:relative;cursor:pointer;transition:background .2s,height .7s;height:0}
+#mh-info .col:hover,#mh-info .col.sel{background:#e8a317}
+#mh-info .col span{position:absolute;top:-20px;width:100%;text-align:center;font-size:13px;font-weight:bold}
+#mh-info .yrs{display:flex;gap:14px}#mh-info .yrs div{flex:1;text-align:center;font-size:13px}
+#mh-info .detail{background:#fff8e6;border:1px solid #f0d58a;padding:10px 14px;border-radius:6px;margin-top:12px;font-size:14px;min-height:44px}
+#mh-info .chips button{margin:0 6px 10px 0;padding:8px 14px;border:2px solid #0033a0;background:#fff;color:#0033a0;border-radius:20px;font-weight:bold;cursor:pointer}
+#mh-info .chips button.on{background:#0033a0;color:#fff}
+#mh-info .split{display:flex;height:46px;border-radius:6px;overflow:hidden;margin:10px 0;font-size:13px;font-weight:bold;color:#fff}
+#mh-info .split div{display:flex;align-items:center;justify-content:center;transition:width .7s;text-align:center}
+#mh-info .note{font-size:12px;color:#55607a;margin-top:14px}
+#mh-info .help{background:#e8f5ec;border:1px solid #9bd0ab;padding:12px 16px;border-radius:6px;margin-top:16px;font-size:14px}
+#mh-info h3{margin:6px 0 10px;font-size:18px;color:#1b2a41}
+#mh-info .ft{font-size:11px;color:#55607a;padding:10px 22px;background:#f3f6fc;border-radius:0 0 12px 12px;border:1px solid #d5dcea;border-top:0}
+#mh-info .dt{aspect-ratio:1;background:#dfe5f0;border-radius:3px;transition:background .3s}#mh-info .dt.f{background:#c0392b}
+@media(max-width:560px){#mh-info .lab{width:100px}}
+</style>
+<div class="hd"><h2>Two Struggles, Often Together</h2><p>How substance use disorders and mental illness overlap among U.S. adults, and in Kentucky. Click, tap and explore.</p></div>
+<div class="tabs" role="tablist">
+<button class="on" data-t="p0">Overdose Deaths</button><button data-t="p1">The Overlap</button><button data-t="p2">Trend 2021–2025</button><button data-t="p3">Kentucky</button><button data-t="p4">Treatment Gap</button></div>
+
+<div class="pane on" id="p0"><h3>Of every 100 drug-related deaths, how many involved a mental-health diagnosis?</h3>
+<div class="chips" id="dch"><button class="on" data-v="37" data-t="United States, 2024: 37% of drug-related deaths involved someone with a confirmed mental-health diagnosis.">United States</button><button data-v="30" data-t="Kentucky, 2024: 30% of drug-related deaths involved someone with a confirmed mental-health diagnosis.">Kentucky</button><button data-v="20" data-t="United States: 20% of people who died of an overdose had been undergoing treatment for a mental-health or substance use disorder. The other 80% had not.">In treatment when they died</button></div>
+<div class="big"><div class="stat"><b id="dbig">37%</b><span id="dlab">of U.S. drug-related deaths</span></div></div>
+<div id="dots" style="display:grid;grid-template-columns:repeat(20,1fr);gap:4px;max-width:520px"></div>
+<div class="detail" id="dtx"></div>
+<p class="note">Each square is 1 of 100 deaths. Source: CDC, 2024 data, as provided by the author.</p></div>
+<div class="pane" id="p1">
+<div class="big"><div class="stat"><b>18.5M</b>U.S. adults had both a mental illness and a substance use disorder in 2025</div>
+<div class="stat"><b>1 in 3</b>adults with a mental illness also had a substance use disorder (2024)</div>
+<div class="stat"><b>46%</b>of adults with a substance use disorder also had a mental illness (2024)</div></div>
+<h3>Tap a group: how many adults also have a substance use disorder?</h3>
+<div class="chips" id="grp"><button class="on" data-v="34.5" data-n="21.2M of 61.5M adults with any mental illness had a substance use disorder.">Adults with mental illness</button><button data-v="100" data-n="Of the 46.3M adults with a substance use disorder in 2024, 21.2M (about 46%) also had a mental illness.">Adults with substance use disorder</button></div>
+<div class="row"><div class="lab">Overlap share</div><div class="track"><div class="bar" id="ov"></div></div></div>
+<div class="detail" id="ovd"></div>
+<p class="note">2024 figures from SAMHSA's NSDUH. "Any mental illness" excludes substance use disorders.</p></div>
+
+<div class="pane" id="p2"><h3>Co-occurring mental illness and substance use disorder, U.S. adults</h3>
+<div class="cols" id="cols"></div><div class="yrs" id="yrs"></div>
+<div class="detail" id="trd">Click a bar to see the details.</div>
+<p class="note">Percent of adults 18+. 2025 estimates use an updated mental-illness model, so older years may differ from earlier publications.</p></div>
+
+<div class="pane" id="p3"><h3>Kentucky adults, 2023–2024 (past-year)</h3>
+<div class="chips" id="age"><button data-a="0">Ages 18–25</button><button data-a="1">Ages 26+</button><button class="on" data-a="2">All adults 18+</button></div>
+<div id="kyb"></div>
+<div class="detail" id="kyd"></div>
+<p class="note">State-level model-based estimates (small area estimation) from SAMHSA. Compare against the bars: the youngest adults carry the highest rates.</p></div>
+
+<div class="pane" id="p4"><h3>When both conditions occur, is anyone getting help?</h3>
+<p>Of 18.5M U.S. adults with both conditions in 2025:</p>
+<div class="split"><div style="background:#2e8b57;width:57.4%">57.4% got treatment</div><div style="background:#c0392b;width:42.6%">42.6% got none</div></div>
+<div class="big"><div class="stat"><b>7.9M</b>adults received no treatment for either condition</div><div class="stat"><b>72.9%</b>of those treated got mental health care only, not substance use care</div></div>
+<h3>Kentucky: need vs. care (2024)</h3>
+<p style="font-size:14px">About <b>75%</b> of Kentuckians classified as needing substance use treatment did not receive it.</p>
+<div class="help"><b>Need help?</b> Call or text <b>988</b> (Suicide &amp; Crisis Lifeline). SAMHSA National Helpline: <b>1-800-662-4357</b>, free, confidential, 24/7. UK students: contact the UK Counseling Center.</div></div>
+
+<div class="ft">Sources: CDC (2024 drug-related death figures, national and Kentucky) and SAMHSA, National Survey on Drug Use and Health (2024 and 2025 annual reports; 2023–2024 state tables). Overlap shows association, not that one condition causes the other. NSDUH models cannot confirm both occurred at the same time within the year. Created by [YOUR NAME], University of Kentucky.</div>
+
+<script>
+(function(){
+var R=document.getElementById('mh-info');
+function $(s){return R.querySelector(s)}
+R.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
+R.querySelectorAll('.tabs button,.pane').forEach(function(x){x.classList.remove('on')});
+b.classList.add('on');$('#'+b.dataset.t).classList.add('on');draw();};});
+function bar(el,w,t){el.style.width='0';setTimeout(function(){el.style.width=w+'%';},30);el.textContent=t||'';}
+var grp=R.querySelectorAll('#grp button');
+grp.forEach(function(b){b.onclick=function(){grp.forEach(function(x){x.classList.remove('on')});b.classList.add('on');ov(b)}});
+function ov(b){b=b||$('#grp .on');var v=b.dataset.v;
+if(v=='100'){bar($('#ov'),46,'≈46% also have mental illness');}else{bar($('#ov'),34.5,'≈34% also have a substance use disorder');}
+$('#ovd').textContent=b.dataset.n;}
+var T=[[2021,7.4,18.8],[2022,8.0,20.5],[2023,7.6,19.5],[2024,7.7,20.1],[2025,7.0,18.5]];
+function trend(){var c=$('#cols'),y=$('#yrs');c.innerHTML='';y.innerHTML='';
+T.forEach(function(t,i){var d=document.createElement('div');d.className='col';d.innerHTML='<span>'+t[1]+'%</span>';
+d.onclick=function(){c.querySelectorAll('.col').forEach(function(x){x.classList.remove('sel')});d.classList.add('sel');
+$('#trd').textContent=t[0]+': '+t[1]+'% of adults, about '+t[2]+' million people, had both conditions.';};
+c.appendChild(d);setTimeout(function(){d.style.height=(t[1]/9*100)+'%'},30);
+var l=document.createElement('div');l.textContent=t[0];y.appendChild(l);});}
+var K=[["Any mental illness",32.75,24.11,25.26,'o'],["Co-occurring SUD + mental illness",11.54,7.64,8.16,''],["Major depressive episode",15.60,9.28,10.12,'o'],["Serious thoughts of suicide",11.15,3.98,4.93,'r'],["Attempted suicide",2.15,0.61,0.82,'r']];
+var KT=["Ages 18–25: about 150,000 Kentuckians have a mental illness; 53,000 have both a mental illness and a substance use disorder.","Ages 26+: about 722,000 have a mental illness; 229,000 have both conditions.","All adults: about 872,000 Kentuckians have a mental illness, and about 282,000 have both conditions."];
+var age=2;
+R.querySelectorAll('#age button').forEach(function(b){b.onclick=function(){R.querySelectorAll('#age button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');age=+b.dataset.a;ky();}});
+function ky(){var h='';K.forEach(function(k,i){h+='<div class="row"><div class="lab">'+k[0]+'</div><div class="track"><div class="bar '+k[4]+'" data-w="'+(k[1+age]/35*100)+'">'+k[1+age].toFixed(1)+'%</div></div></div>';});
+$('#kyb').innerHTML=h;$('#kyd').textContent=KT[age];
+setTimeout(function(){R.querySelectorAll('#kyb .bar').forEach(function(b){b.style.width=b.dataset.w+'%'})},30);}
+var dch=R.querySelectorAll('#dch button');
+dch.forEach(function(b){b.onclick=function(){dch.forEach(function(x){x.classList.remove('on')});b.classList.add('on');dts(b)}});
+function dts(b){b=b||$('#dch .on');var v=+b.dataset.v,g=$('#dots');g.innerHTML='';
+for(var i=0;i<100;i++){var d=document.createElement('div');d.className='dt';g.appendChild(d);(function(d,i){if(i<v)setTimeout(function(){d.classList.add('f')},i*12)})(d,i)}
+$('#dbig').textContent=v+'%';$('#dlab').textContent=b.textContent=='United States'?'of U.S. drug-related deaths involved a mental-health diagnosis':b.textContent=='Kentucky'?'of Kentucky drug-related deaths involved a mental-health diagnosis':'of overdose deaths were in treatment for a mental-health or substance use disorder';
+$('#dtx').textContent=b.dataset.t;}
+function draw(){dts();ov();trend();ky();}
+draw();
+})();
+</script></div>
